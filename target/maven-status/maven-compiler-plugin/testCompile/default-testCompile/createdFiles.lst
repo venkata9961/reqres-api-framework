@@ -1,0 +1,12 @@
+com\automation\reqres\StepDefinition\ReqResStepDefinitions.class
+com\automation\reqres\explorer\ApiExplorer.class
+com\automation\reqres\steps\ResponseSteps.class
+com\automation\reqres\steps\RequestSteps.class
+com\automation\reqres\hooks\Hooks.class
+com\automation\reqres\models\UserPayload.class
+com\automation\reqres\runners\FailedRunner.class
+com\automation\reqres\runners\TestRunner.class
+com\automation\reqres\api\ReqResClient.class
+com\automation\reqres\steps\SetupSteps.class
+com\automation\reqres\context\ScenarioContext.class
+com\automation\reqres\config\ConfigReader.class
